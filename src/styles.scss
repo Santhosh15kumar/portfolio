@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap');
+
+:root { color-scheme: dark; --bg: #0c100e; --panel: #111713; --text: #edf0e9; --muted: #9ba49a; --dim: #667067; --line: #ffffff12; --line-strong: #ffffff24; --accent: #c4eb7a; --font-sans: 'DM Sans', 'Segoe UI', sans-serif; --font-mono: 'DM Mono', 'Consolas', monospace; font-family: var(--font-sans); scroll-behavior: smooth; }
+* { box-sizing: border-box; }
+html { scroll-padding-top: 76px; }
+body { margin: 0; min-width: 320px; background: var(--bg); color: var(--text); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+body:before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(ellipse at 80% -12%, #c5ec7609 0, transparent 38%), radial-gradient(ellipse at 0 60%, #7e9c7b08 0, transparent 35%); }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; }
+::selection { color: #10130d; background: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
