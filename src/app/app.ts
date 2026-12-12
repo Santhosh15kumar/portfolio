@@ -36,9 +36,11 @@ export class App {
   ];
 
   protected readonly skills = [
-    { group: 'Frontend', items: ['Angular', 'TypeScript', 'HTML', 'SCSS'] },
+    { group: 'Frontend', items: ['Angular', 'TypeScript', 'RxJS', 'HTML', 'SCSS'] },
     { group: 'Backend', items: ['Node.js', 'Express.js', 'REST APIs'] },
-    { group: 'Data & tooling', items: ['MySQL', 'Cloudflare D1', 'Docker', 'Git'] },
+    { group: 'Databases', items: ['MySQL', 'Cloudflare D1'] },
+    { group: 'Cloud & deployment', items: ['Cloudflare Workers', 'Firebase Hosting', 'Docker'] },
+    { group: 'Version control', items: ['Git'] },
     { group: 'Authentication', items: ['Firebase Authentication'] },
   ];
 
